@@ -1,6 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Coustard:wght@400;900&display=swap');
 .navbar ul{
     list-style-type: none;
     background-color: #b7c0da;
+    width:100%;
     padding: 0px;
     margin: 0px;
     overflow:hidden
@@ -15,4 +17,119 @@
 }  
 .navbar li{
     float:left;
+    font-size: 20px;
+}
+.email-button {
+    background-image: url("icons/email.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: transparent;
+    border: none;
+    width: 1px;
+    height: 1px;
+    position: absolute;
+    top: 20px;
+    left: 1330px;
+    z-index: 7;
+}
+.linkedin-button {
+    background-image: url("icons/linkedin.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: transparent;
+    border: none;
+    width: 1px;
+    height: 1px;
+    position: absolute;
+    top: 20px;
+    left: 1380px;
+    z-index: 7;
+}
+.github-button {
+    background-image: url("icons/github.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: transparent;
+    border: none;
+    width: 4px;
+    height: 4px;
+    position: absolute;
+    top: 20px;
+    left: 1430px;
+    z-index: 7;
+}
+.firstcontainer {
+    width: 100%;
+    height: 750px;
+    box-sizing: border-box;
+    margin-right: 0px;
+    padding: 5px;
+    padding-left: 20px;
+    background-image: url("images/background.png");
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+}
+.main-title{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 25px;
+    color: black;
+    text-align: left;
+    padding: 50px;
+    position: absolute;
+    top: 70px;
+    left: 50px;
+    margin: 0;
+    z-index: 3;
+}
+.highlight{
+    background-color: #8cc2f8;
+    width: 200px;
+    height: 50px;
+    margin-right: 0px;
+    padding: 5px;
+    padding-left: 20px;
+    left: 330px;
+    top: 150px;
+    position: absolute;
+    z-index: 2;
+}
+.introduction{
+    position: absolute;
+    top: 150px;
+    left: 50px;
+    width: 40%;
+    margin: 0;
+    padding: 0 50px;
+    top: 220px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    z-index: 3;
+}
+.character {
+    float: right;
+    margin-right: -94px;
+    position: relative;
+    z-index: 4;
+}
+.contact {
+    float: right;
+    margin-right: 0px;
+    top: 350px;
+    position: relative;
+    z-index: 5;
+}
+.contact-button {
+    background-image: url("icons/@button.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: transparent;
+    border: none;
+    width: 80px;
+    height: 80px;
+    padding: 0;
+    position: absolute;
+    top: 460px;
+    left: 760px;
+    z-index: 6;
 }

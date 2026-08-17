@@ -7,24 +7,48 @@
     <body>
         <nav class = "navbar">
             <ul>
-                <li><a href="">home</a></li>
-                <li><a href="">about me</a></li>
-                <li><a href="">projects</a></li>
-                <li><a href="" class="email-button">email</a></li>
-                <li><a href="" class="linkedin-button">linkedin</a></li>
-                <li><a href="" class="github-button">github</a></li>
+                <div class="nav-links">
+                    <li><a href="#home">home</a></li>
+                    <li><a href="#about">about me</a></li>
+                    <li><a href="#projects">projects</a></li>
+                </div>
+                <div class="social-links">
+                    <li><a href="mailto:florines@student.ubc.ca" class="email-button"></a></li>
+                    <li><a href="https://www.linkedin.com/in/florinesetiawan/" class="linkedin-button"></a></li>
+                    <li><a href="https://github.com/florinesetiawan" class="github-button"></a></li>
+                </div>
             </ul>
         </nav>
         <main>
-            <div class = "main-title">
-                <h1>hi! i'm florine!</h1>
+            <div class = "firstcontainer" id="home">
+                <div class = "main-title">
+                    <h1>hi! i'm florine!</h1>
+                </div>
+                <div class = "highlight">
+                </div>
+                <div class = "introduction">
+                    <p>
+                        A first year BSC student at the University of British 
+                        Columbia. Currently learning how to balance life and 
+                        education at the same time. I am excited to start my journey 
+                        in the field of computer science and explore the endless 
+                        possibilities it has to offer.
+                    </p>
+                </div>
+                <img src="images/character.png" class = "character" width = "660px" height = "750px">
+                <img src="images/getincontact.png" class = "contact">
+                <a href="mailto:florines@student.ubc.ca" class="contact-button"></a>
             </div>
-            <div class = "introduction">
-                <p>
-                    A first year BSC student at the University of British Columbia. Currently learning how to balance life and be fluent in languages at the same time!
-                </p>
+            
+            <div id="about" style="height: 600px; padding: 50px; background-color: #f5f5f5;">
+                <h2>About Me</h2>
+                <p>Add your about section content here</p>
             </div>
-            <img src="images/download.png">
+            
+            <div id="projects" style="height: 600px; padding: 50px; background-color: #fff;">
+                <h2>Projects</h2>
+                <p>Add your projects content here</p>
+            </div>
         </main>
     </body>
 </html>
