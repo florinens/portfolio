@@ -98,7 +98,6 @@
 }
 .introduction{
     position: absolute;
-    top: 160px;
     left: 50px;
     width: 40%;
     margin: 0;
@@ -137,4 +136,73 @@
     top: 495px;
     left: 720px;
     z-index: 6;
+}
+.sub-title{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 25px;
+    color: #545454;
+    text-align: center;
+    padding: 50px;
+    position: absolute;
+    top: 170px;
+    left: 600px;
+    margin: 0;
+    z-index: 3;
+}
+.secondcontainer {
+    width: 100%;
+    height: 815px;
+    box-sizing: border-box;
+    margin-right: 0px;
+    padding: 5px;
+    padding-left: 20px;
+    background-image: url("images/background2.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+}
+.florine {
+    float: left;
+    width: 515px;
+    height: 650px;
+    top: 70px;
+    left: 75px;
+    position: relative;
+    z-index: 4;
+}
+.description{
+    position: absolute;
+    top: 320px;
+    left: 600px;
+    width: 35%;
+    margin: 0;
+    padding: 0 50px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    z-index: 3;
+}
+.weekendinc{
+    position: absolute;
+    top: 340px;
+    left: 620px;
+    width: 35%;
+    margin: 0;
+    padding: 0 50px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    z-index: 3;
+    color: #2e9dff;
+}
+.works{
+    position: absolute;
+    top: 420px;
+    left: 600px;
+    margin: 0;
+    padding: 0 50px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    z-index: 3;
 }
