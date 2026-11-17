@@ -1,208 +1,240 @@
-@import url('https://fonts.googleapis.com/css2?family=Coustard:wght@400;900&display=swap');
-.navbar ul{
-    list-style-type: none;
-    background-color: #b7c0da;
-    width:100%;
-    padding: 0px;
-    margin: 0px;
-    overflow:hidden
+@import url('https://fonts.googleapis.com/css2?family=Coustard:wght@400;900&family=Roboto:wght@400;700&display=swap');
+
+:root {
+    --nav-h: 60px;
+    --section-h: clamp(640px, 100vh, 815px);
+    --heading-size: clamp(1.9rem, 2.7vw, 2.4rem);
 }
-.navbar a{
-    color:black;
-    text-decoration: none;
-    padding: 20px;
-    display: block;
-    text-align: left;
-    font-family: 'Helvetica Neue', sans-serif;
-}  
-.navbar li{
-    float:left;
-    font-size: 20px;
-}
-.email-button {
-    background-image: url("icons/email.png");
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-color: transparent;
-    border: none;
-    width: 1px;
-    height: 1px;
-    position: absolute;
-    top: 20px;
-    left: 1330px;
-    z-index: 7;
-}
-.linkedin-button {
-    background-image: url("icons/linkedin.png");
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-color: transparent;
-    border: none;
-    width: 1px;
-    height: 1px;
-    position: absolute;
-    top: 20px;
-    left: 1380px;
-    z-index: 7;
-}
-.github-button {
-    background-image: url("icons/github.png");
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-color: transparent;
-    border: none;
-    width: 4px;
-    height: 4px;
-    position: absolute;
-    top: 20px;
-    left: 1430px;
-    z-index: 7;
-}
-.firstcontainer {
-    width: 100%;
-    height: 815px;
+
+* {
     box-sizing: border-box;
-    margin-right: 0px;
-    padding: 5px;
-    padding-left: 20px;
-    background-image: url("images/background.png");
-    background-size: cover;
-    background-repeat: no-repeat;
-    overflow: hidden;
-    position: relative;
-    z-index: 1;
 }
-.main-title{
-    font-family: 'Courier New', Courier, monospace;
-    font-size: 25px;
+html {
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 clamp(8px, 2vw, 30px) 0 clamp(8px, 1.6vw, 22px);
+    background-color: #b7c0da;
+}
+.navbar ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.navbar li {
+    font-size: 24px;
+}
+.navbar a {
+    display: block;
+    padding: 16px 18px;
     color: black;
-    text-align: left;
-    padding: 50px;
-    position: absolute;
-    top: 100px;
-    left: 50px;
-    margin: 0;
-    z-index: 3;
+    text-decoration: none;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
 }
-.highlight{
+.social-links a {
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    margin: 0 7px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+.email-button    { background-image: url("icons/email.png"); }
+.linkedin-button { background-image: url("icons/linkedin.png"); }
+.github-button   { background-image: url("icons/github.png"); }
+
+/* ---------- Hero ---------- */
+.firstcontainer {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) min(44vw, 606px);
+    column-gap: clamp(20px, 4.4vw, 60px);
+    min-height: clamp(640px, calc(100vh - var(--nav-h)), 815px);
+    padding: 0 0 0 clamp(20px, 8.3vw, 160px);
+    background: url("images/background.png") center / cover no-repeat;
+    overflow: hidden;            /* crops the character at the right and bottom edges */
+}
+.hero-text {
+    align-self: center;
+    padding: 40px 0;
+}
+.main-title {
+    margin: 0 0 20px;
+    font-family: 'Coustard', Georgia, serif;
+    font-weight: 400;
+    font-size: var(--heading-size);
+    line-height: 1.25;
+    color: black;
+}
+.highlight {
     background-color: #8cc2f8;
-    width: 200px;
-    height: 50px;
-    margin-right: 0px;
-    padding: 5px;
-    padding-left: 20px;
-    left: 330px;
-    top: 180px;
-    position: absolute;
-    z-index: 2;
+    padding: 0 0.08em;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
 }
-.introduction{
-    position: absolute;
-    left: 50px;
-    width: 40%;
+.introduction {
     margin: 0;
-    padding: 0 50px;
-    top: 250px;
+    max-width: 520px;
     font-family: 'Roboto', sans-serif;
     font-size: 18px;
-    z-index: 3;
+    line-height: 1.7;
 }
-.character {
-    float: right;
-    width:700px;
-    height: 800px;
-    top: 10px;
-    margin-right: -94px;
+
+/* "get in contact!" bubble + @ button sit below the intro, so they can never cover it.
+   Tweak the button with margin-top (up/down) and margin-left (left/right). */
+.contact-wrap {
     position: relative;
-    z-index: 4;
+    z-index: 2;                  /* stays in front of the character */
+    width: clamp(170px, 49%, 290px);
+    margin: 44px 0 0 min(76%, 447px);
 }
 .contact {
-    float: right;
-    margin-right: 0px;
-    top: 380px;
-    position: relative;
-    z-index: 5;
+    display: block;
+    width: 100%;
+    height: auto;
 }
 .contact-button {
-    background-image: url("icons/@button.png");
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-color: transparent;
-    border: none;
-    width: 80px;
-    height: 80px;
-    padding: 0;
-    position: absolute;
-    top: 495px;
-    left: 720px;
-    z-index: 6;
+    display: block;
+    width: 28%;
+    aspect-ratio: 1;
+    margin: -12.5% 0 0 55.7%;
+    background: url("icons/@button.png") center / contain no-repeat;
 }
-.sub-title{
-    font-family: 'Courier New', Courier, monospace;
-    font-size: 25px;
-    color: #545454;
-    text-align: center;
-    padding: 50px;
-    position: absolute;
-    top: 170px;
-    left: 600px;
-    margin: 0;
-    z-index: 3;
-}
-.secondcontainer {
-    width: 100%;
-    height: 815px;
-    box-sizing: border-box;
-    margin-right: 0px;
-    padding: 5px;
-    padding-left: 20px;
-    background-image: url("images/background2.png");
-    background-size: cover;
-    background-repeat: no-repeat;
-    overflow: hidden;
+
+/* The character hangs from the top and is cropped by the section edges */
+.hero-art {
     position: relative;
-    z-index: 1;
+    margin-right: calc(-1 * min(6.9vw, 94px));
+}
+.character {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    width: 100%;
+    height: auto;
+}
+
+/* ---------- About ---------- */
+.secondcontainer {
+    display: grid;
+    grid-template-columns: minmax(0, 391fr) minmax(0, 515fr);
+    column-gap: clamp(30px, 4.9vw, 67px);
+    align-items: center;
+    min-height: var(--section-h);
+    padding: 40px max(20px, 17.8vw) 40px max(20px, 11vw);
+    background: url("images/background2.png") center / cover no-repeat;
 }
 .florine {
-    float: left;
-    width: 515px;
-    height: 650px;
-    top: 70px;
-    left: 75px;
-    position: relative;
-    z-index: 4;
+    display: block;
+    width: 100%;
+    height: auto;
 }
-.description{
-    position: absolute;
-    top: 320px;
-    left: 600px;
-    width: 35%;
-    margin: 0;
-    padding: 0 50px;
+.sub-title {
+    margin: 0 0 28px;
+    font-family: 'Coustard', Georgia, serif;
+    font-weight: 400;
+    font-size: var(--heading-size);
+    color: #545454;
+    text-align: left;
+}
+.description,
+.works {
+    margin: 0 0 28px;
     font-family: 'Roboto', sans-serif;
     font-size: 18px;
-    z-index: 3;
+    line-height: 1.7;
 }
-.weekendinc{
-    position: absolute;
-    top: 340px;
-    left: 620px;
-    width: 35%;
-    margin: 0;
-    padding: 0 50px;
-    font-family: 'Roboto', sans-serif;
-    font-size: 18px;
+.works {
+    margin-bottom: 0;
+}
+.company {
     font-weight: bold;
-    z-index: 3;
     color: #2e9dff;
 }
-.works{
-    position: absolute;
-    top: 420px;
-    left: 600px;
-    margin: 0;
-    padding: 0 50px;
-    font-family: 'Roboto', sans-serif;
-    font-size: 18px;
-    z-index: 3;
+.skills {
+    display: flex;
+    flex-wrap: wrap;               /* icons wrap onto a new row instead of overflowing */
+    gap: 16px;
+    width: fit-content;
+    max-width: 100%;
+    margin: 22px 0 0;
+    padding: 11px;
+    list-style: none;
+    background: #999999;
+    border-radius: 14px;
+}
+.skills img {
+    display: block;
+    width: 58px;
+    height: 58px;
+    border-radius: 11px;
+}
+
+/* ---------- Narrow windows: stack everything ---------- */
+@media (max-width: 800px) {
+    .navbar {
+        padding: 0 8px;
+    }
+    .navbar li {
+        font-size: 16px;
+    }
+    .navbar a {
+        padding: 14px 12px;
+    }
+    .social-links a {
+        width: 30px;
+        height: 30px;
+        margin: 0 5px;
+    }
+
+    .firstcontainer {
+        grid-template-columns: 1fr;
+        row-gap: 20px;
+        min-height: 0;
+        padding: 30px 20px 0;
+    }
+    .hero-text {
+        padding: 10px 0 0;
+    }
+    .contact-wrap {
+        width: min(260px, 70%);
+        margin-left: 15%;
+    }
+    .hero-art {
+        width: min(420px, 100%);
+        margin: 0 auto;
+    }
+    .character {
+        position: static;
+        display: block;
+    }
+
+    .secondcontainer {
+        grid-template-columns: 1fr;
+        row-gap: 30px;
+        min-height: 0;
+        padding: 40px 20px;
+    }
+    .florine {
+        max-width: 360px;
+        justify-self: center;
+    }
+    .skills {
+        gap: 12px;
+    }
+    .skills img {
+        width: 52px;
+        height: 52px;
+    }
 }

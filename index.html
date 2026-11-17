@@ -1,65 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title>Florine's Portfolio</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <nav class = "navbar">
-            <ul>
-                <div class="nav-links">
-                    <li><a href="#home">home</a></li>
-                    <li><a href="#about">about me</a></li>
-                    <li><a href="#projects">projects</a></li>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Florine's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="#home">home</a></li>
+            <li><a href="#about">about me</a></li>
+            <li><a href="#projects">projects</a></li>
+        </ul>
+        <ul class="social-links">
+            <li><a href="mailto:florines@student.ubc.ca" class="email-button" aria-label="Email"></a></li>
+            <li><a href="https://www.linkedin.com/in/florinesetiawan/" class="linkedin-button" aria-label="LinkedIn"></a></li>
+            <li><a href="https://github.com/florinesetiawan" class="github-button" aria-label="GitHub"></a></li>
+        </ul>
+    </nav>
+    <main>
+        <!-- ===== Hero ===== -->
+        <section class="firstcontainer" id="home">
+            <div class="hero-text">
+                <h1 class="main-title">hi! i'm <span class="highlight">florine!</span></h1>
+                <p class="introduction">
+                    A first year BSC student at the University of British
+                    Columbia. Currently learning how to balance life and
+                    education at the same time. I am excited to start my journey
+                    in the field of computer science and explore the endless
+                    possibilities it has to offer.
+                </p>
+                <div class="contact-wrap">
+                    <img src="images/getincontact.png" class="contact" alt="get in contact!">
+                    <a href="mailto:florines@student.ubc.ca" class="contact-button" aria-label="Email Florine"></a>
                 </div>
-                <div class="social-links">
-                    <li><a href="mailto:florines@student.ubc.ca" class="email-button"></a></li>
-                    <li><a href="https://www.linkedin.com/in/florinesetiawan/" class="linkedin-button"></a></li>
-                    <li><a href="https://github.com/florinesetiawan" class="github-button"></a></li>
-                </div>
-            </ul>
-        </nav>
-        <main>
-            <div class = "firstcontainer" id="home">
-                <div class = "main-title">
-                    <h1>hi! i'm florine!</h1>
-                </div>
-                <div class = "highlight">
-                </div>
-                <div class = "introduction">
-                    <p>
-                        A first year BSC student at the University of British 
-                        Columbia. Currently learning how to balance life and 
-                        education at the same time. I am excited to start my journey 
-                        in the field of computer science and explore the endless 
-                        possibilities it has to offer.
-                    </p>
-                </div>
-                <img src="images/character.png" class = "character">
-                <img src="images/getincontact.png" class = "contact">
-                <a href="mailto:florines@student.ubc.ca" class="contact-button"></a>
             </div>
-            <div class = "secondcontainer" id="about">
-                <img src="images/florine.png" class = "florine">
-                <div class = "sub-title">
-                    <h1># about me</h1>
-                </div>
-                <div class = "description">
-                    <p>
-                        I am an international student at UBC. I have previous experience at ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎    as a Back-end intern in July 2024. I’m looking to gain more experience aside from being a full-time student!
-                    </p>
-                </div>
-                <div class = "weekendinc">
-                    <p>
-                        Weekend Inc.
-                    </p>
-                </div>
-                <div class = "works">
-                    <p>
-                        I have worked with:
-                    </p>
-                </div>
-            </div> 
-        </main>
-    </body>
+            <div class="hero-art">
+                <img src="images/character.png" class="character" alt="Pixel-art illustration of Florine wearing headphones">
+            </div>
+        </section>
+
+        <!-- ===== About ===== -->
+        <section class="secondcontainer" id="about">
+            <img src="images/florine.png" class="florine" alt="Photo of Florine">
+            <div class="about-text">
+                <h2 class="sub-title"># about me</h2>
+                <p class="description">
+                    I am an international student at UBC. I have previous experience at
+                    <span class="company">Weekend Inc.</span> as a Back-end intern in
+                    July 2024. I’m looking to gain more experience aside from being a
+                    full-time student!
+                </p>
+                <p class="works">I have worked with:</p>
+                <ul class="skills">
+                    <li><img src="icons/python.png" alt="Python"></li>
+                    <li><img src="icons/java.png" alt="Java"></li>
+                    <li><img src="icons/web.png" alt="HTML, CSS and JavaScript"></li>
+                    <li><img src="icons/mysql.png" alt="MySQL"></li>
+                    <li><img src="icons/php.png" alt="PHP"></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+</body>
 </html>
