@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Florine's Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <nav class="navbar">
@@ -53,15 +54,27 @@
                     full-time student!
                 </p>
                 <p class="works">I have worked with:</p>
-                <ul class="skills">
-                    <li><img src="icons/python.png" alt="Python"></li>
-                    <li><img src="icons/java.png" alt="Java"></li>
-                    <li><img src="icons/web.png" alt="HTML, CSS and JavaScript"></li>
-                    <li><img src="icons/mysql.png" alt="MySQL"></li>
-                    <li><img src="icons/php.png" alt="PHP"></li>
-                </ul>
+                <div class="skills-slider" id="skills-slider"></div>
             </div>
         </section>
+
+        <section class="projects-section" id="projects">
+        <div class="finder">
+            <aside class="finder-side">
+                <div class="dots"><span></span><span></span><span></span></div>
+                <ul><li>Recents</li><li>Shared</li></ul>
+                <p>Favorites</p>
+                <ul><li>Applications</li><li>Desktop</li><li>Documents</li><li>Downloads</li></ul>
+                <p>Locations</p>
+                <ul><li>iCloud Drive</li><li>florines</li><li>Macintosh HD</li><li>AirDrop</li></ul>
+            </aside>
+            <div class="finder-main">
+                <div class="finder-bar">&#8249;&emsp;&#8250;&emsp;<strong>projects</strong></div>
+                <ul class="folders" id="folders"></ul>
+            </div>
+        </div>
+    </section>
+
     </main>
 </body>
 </html>
