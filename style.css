@@ -305,10 +305,18 @@ body {
 }
 
 /* ===== Projects window ===== */
-.projects-section { padding: 60px 5%; }
+.projects-section { 
+    padding: 60px 5%;
+    min-height: var(--section-h);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   /* centres the window vertically */
+    background: url("images/background3.png") center / cover no-repeat;
+}
 
 .finder {
     display: flex;
+    width: 100%;
     max-width: 900px;
     min-height: 420px;
     margin: 0 auto;
