@@ -10,12 +10,8 @@ My first portfolio website!
 
 </div>
 
-## Built with HTML + CSS + JS
+Built with HTML + CSS + JS
 
-## Say hello!
+# Say hello!
 
 [LinkedIn](https://linkedin.com/in/florinesetiawan/) · [Email](mailto:florines@student.ubc.ca)
-
-<div align="center">
-
-</div>
