@@ -101,7 +101,7 @@ const skills = [
 // ===== Project folders =====
 // Change the names and links to your own projects.
 const projects = [
-    { name: "coming soon!", link: "https://github.com/florinesetiawan" },
+    { name: "SaljuStore website", link: "https://github.com/florinens/SaljuStore-Website" },
 ];
 
 projects.forEach(({ name, link }) => {
